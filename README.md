@@ -225,7 +225,7 @@ p.note { display: none; }
 
 <h2><span class="yellow">市場で売られているイキのいいお魚、1袋5匹入りで50バーツ</span></h2>
 <div class="youtube-wrapper">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CYUyUIMQwk?si=qEvSXhxXyjUrGWRB&autoplay=1&mute=1&loop=1&playlist=CYUyUIMQwk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3CYUyUIMQwk?si=qEvSXhxXyjUrGWRB&autoplay=1&mute=1&loop=1&playlist=3CYUyUIMQwk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
 <h2><span class="yellow">可愛らしい焼き物は女の子に人気</span></h2>
