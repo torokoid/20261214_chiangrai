@@ -237,7 +237,7 @@ p.note { display: none; }
 <h2><span class="yellow">カエルの姿焼き</span></h2>
 <a href="20261214_00018.jpeg" target="_blank"><img src="20261214_00018.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
-<h2><span class="yellow">スーパーには学校帰りの送迎バス、生徒は全員ここで降りてここから親の車で帰ります。自宅が山間部の中国系生徒などへの対応。</span></h2>
+<h2><span class="yellow">スーパーには学校帰りの送迎バス。生徒は全員ここで降りて、ここから親の車で帰ります。自宅が山間部の中国系生徒などへの対応。</span></h2>
 <a href="20261214_00019.jpeg" target="_blank"><img src="20261214_00019.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
 <h2><span class="yellow">店内は果物が色鮮やか</span></h2>
